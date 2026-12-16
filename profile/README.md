@@ -1,6 +1,8 @@
-# Gildarah
+<h1 align="center">Gildarah</h1>
 
-![Gildarah golden G emblem](emblem-512.png)
+<p align="center">
+  <img src="emblem-120.webp" alt="Gildarah golden G emblem" width="120" height="120">
+</p>
 
 **Gildarah, The Real Empire Sim.**
 
