@@ -18,7 +18,7 @@ Support: support@gildarah.com
 
 Start here: [Gildarah on GitHub](https://github.com/gildarah/gildarah) ·
 [Website](https://gildarah.com) ·
-[Update Log](https://status.gildarah.com/updates.html)
+[Update Log](https://status.gildarah.com/updates)
 
 ## What makes it different
 
@@ -65,7 +65,7 @@ it here, free and open source.
 - **Dec 2026**, Status checker prepared for public release, standard
   library only.
 - **Ongoing**, every version recorded in the public
-  [Update Log](https://status.gildarah.com/updates.html), newest first.
+  [Update Log](https://status.gildarah.com/updates), newest first.
 
 <br>
 
