@@ -16,11 +16,16 @@ and education systems.
 
 Support: support@gildarah.com
 
-Start here: [Gildarah on GitHub](https://github.com/gildarah/gildarah) ·
-[Website](https://gildarah.com) ·
+Start here: [Website](https://gildarah.com) ·
+[Join the alpha list](https://gildarah.com) ·
 [Update Log](https://status.gildarah.com/updates)
 
 ## What makes it different
+
+You start with 1 week of real average pay for where you live, open
+your first business, and build from there: more locations, more
+countries, more of the map under your name. Play solo or in the
+shared Real World.
 
 Worlds open on real numbers at their start date, then supply and demand
 moves them.
@@ -28,6 +33,15 @@ moves them.
 Laws, taxes, permits, licensing, and wage floors never deviate.
 
 Nobody's information is ever sold.
+
+## Alpha testers wanted
+
+Testing runs in phases, alpha first, and places go to the test list
+first. Join the list at [gildarah.com](https://gildarah.com) and you
+will get 1 email when the alpha opens. Signing up also banks you
+48 hours of ad-free play at public release.
+
+Gildarah is in alpha development.
 
 ## Software we developed
 
@@ -38,9 +52,6 @@ it here, free and open source.
 - **Gildarah Status Checker**, one-file Python timing and status checker
   for sites you own. No tracking. No phoning home.
   [Checker link goes here at the public flip]
-- **[Gildarah](https://github.com/gildarah/gildarah)**, the front door
-  to the game: what it is, what makes it different, and how to join the
-  alpha list.
 
 <br>
 
@@ -56,8 +67,7 @@ it here, free and open source.
 
 ## Accomplishments and history
 
-- **Dec 2026**, Gildarah organization established on GitHub, game front
-  door published and pinned.
+- **Dec 2026**, Gildarah organization established on GitHub.
 - **Dec 14, 2026**, Umami production build published with measured
   results and maintainer notes.
 - **Dec 15, 2026**, an Umami maintainer carried 2 of our design
